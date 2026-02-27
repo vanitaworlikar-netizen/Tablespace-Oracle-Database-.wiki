@@ -6,3 +6,5 @@ All datafiles are associated with a tablespace. One tablespace can have multiple
 
 **Creating table space: We create tablespaces to store specific user or application data separately. Datafiles can be placed in different locations for better security and recovery purposes.**
 ***
+Creating one table space name “roy” with the datafile name “roy01.dbf” size is 100M, Now its get reflecting below.
+<img width="724" height="366" alt="image" src="https://github.com/user-attachments/assets/d12bc46c-f660-42c7-8b4d-469a6b6dc082" />
