@@ -46,3 +46,5 @@ After creating the undo tablespace manually we have to set that, than it become 
 
 <img width="721" height="194" alt="image" src="https://github.com/user-attachments/assets/7e9916db-2d3d-418e-9a48-029e9f2764d5" />
 
+<img width="727" height="92" alt="image" src="https://github.com/user-attachments/assets/6f829c15-b484-4e9c-82df-7fbecefafce7" />
+
