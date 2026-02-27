@@ -41,3 +41,8 @@ Handling undo files:
 Here my default undo tablespace name is ‘UNDOTBS1’ and data file ‘undotbs01.dbf’ want to change that default, now create one undo tablespace along with data file.
 
 <img width="726" height="191" alt="image" src="https://github.com/user-attachments/assets/43e02700-4fc7-4849-832f-2a831329b7fc" />
+
+After creating the undo tablespace manually we have to set that, than it become automatic undo file, from where get rollback or any update, delete, insert run prior data get stored in undo file.
+
+<img width="721" height="194" alt="image" src="https://github.com/user-attachments/assets/7e9916db-2d3d-418e-9a48-029e9f2764d5" />
+
