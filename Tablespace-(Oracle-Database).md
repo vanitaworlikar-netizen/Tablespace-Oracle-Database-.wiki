@@ -8,3 +8,11 @@ All datafiles are associated with a tablespace. One tablespace can have multiple
 ***
 Creating one table space name “roy” with the datafile name “roy01.dbf” size is 100M, Now its get reflecting below.
 <img width="724" height="366" alt="image" src="https://github.com/user-attachments/assets/d12bc46c-f660-42c7-8b4d-469a6b6dc082" />
+
+If file size is full 100M then user not able to logged in and database also not work, for avoiding that kind of situation, we have to give max size and how it will get extended let see. For that another datafile need to create or whatever we creating first time that time we can mention all those, under same tablespace name, just giving max 300M, after 150M full getting 50M extend, again 50M like this way it will store up to 300M.
+
+<img width="724" height="139" alt="image" src="https://github.com/user-attachments/assets/e3b20e4d-2183-4b54-bc2b-a48f15ef30da" />
+
+<img width="729" height="101" alt="image" src="https://github.com/user-attachments/assets/611f3aae-6329-4580-9840-8a2a676760e4" />
+<img width="722" height="295" alt="image" src="https://github.com/user-attachments/assets/1230a08e-8e18-469b-b7e0-66e371d2bb32" />
+
