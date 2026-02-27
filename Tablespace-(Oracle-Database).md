@@ -25,3 +25,19 @@ Which table space we can’t drop:
 <img width="722" height="375" alt="image" src="https://github.com/user-attachments/assets/2bfcf432-bf93-41ab-a5ca-a6486b91f052" />
 
 <img width="718" height="171" alt="image" src="https://github.com/user-attachments/assets/30209e7c-a820-4260-8057-2ca413b18452" />
+
+Whatever tablespace we create manually for specific user or application that we can drop also we can offline that rest we can’t do anything.
+
+There are three type of table spaces are there.
+
+***
+1. Normal tablespace.
+2. Undo tablespace.
+3. Temp tablespace.
+
+Handling undo files:
+
+***
+Here my default undo tablespace name is ‘UNDOTBS1’ and data file ‘undotbs01.dbf’ want to change that default, now create one undo tablespace along with data file.
+
+<img width="726" height="191" alt="image" src="https://github.com/user-attachments/assets/43e02700-4fc7-4849-832f-2a831329b7fc" />
