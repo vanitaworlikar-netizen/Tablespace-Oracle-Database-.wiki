@@ -15,4 +15,6 @@ If file size is full 100M then user not able to logged in and database also not 
 
 <img width="722" height="410" alt="image" src="https://github.com/user-attachments/assets/c4c68595-4e28-4c86-bbe0-769b9c6b1bbf" />
 
+If we want to drop any datafile from tablespace, we can’t delete first datafile of any tablespace, from second onwards we can delete, here ‘roy’ table space have two data file roy01 and roy02, roy01 can’t delete
 
+***
