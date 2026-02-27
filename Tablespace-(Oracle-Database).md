@@ -1,4 +1,4 @@
-* Tablespace:
+* **Tablespace:**
 ***
 All datafiles are associated with a tablespace. One tablespace can have multiple datafiles. Tablespace represents logical storage, and datafiles represent physical storage in the database.
 
