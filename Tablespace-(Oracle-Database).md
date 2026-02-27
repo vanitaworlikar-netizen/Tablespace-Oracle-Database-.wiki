@@ -49,3 +49,7 @@ After creating the undo tablespace manually we have to set that, than it become 
 <img width="727" height="92" alt="image" src="https://github.com/user-attachments/assets/6f829c15-b484-4e9c-82df-7fbecefafce7" />
 
 <img width="727" height="194" alt="image" src="https://github.com/user-attachments/assets/4555422d-cb11-4415-bce6-e7b5d209bf8c" />
+
+Here we drop undo tablespace, prior there was undotbs1 after creating undotbs2, I set the undo table space “undotbs2” become active, try to drop that through the error but “undotbs1” easily get drop, when there was only one not able to drop “undotbs1”.
+
+<img width="720" height="161" alt="image" src="https://github.com/user-attachments/assets/9f559c85-2612-4b76-86b9-b8780697a90c" />
