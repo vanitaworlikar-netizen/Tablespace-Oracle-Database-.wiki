@@ -20,3 +20,8 @@ If we want to drop any datafile from tablespace, we can’t delete first datafil
 ***
 <img width="845" height="420" alt="image" src="https://github.com/user-attachments/assets/38b27151-04d8-4825-97c8-78bc5bffe00b" />
 
+Which table space we can’t drop:
+
+<img width="722" height="375" alt="image" src="https://github.com/user-attachments/assets/2bfcf432-bf93-41ab-a5ca-a6486b91f052" />
+
+<img width="718" height="171" alt="image" src="https://github.com/user-attachments/assets/30209e7c-a820-4260-8057-2ca413b18452" />
