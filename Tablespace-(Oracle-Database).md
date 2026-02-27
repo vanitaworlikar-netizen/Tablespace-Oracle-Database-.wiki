@@ -13,7 +13,6 @@ If file size is full 100M then user not able to logged in and database also not 
 
 <img width="724" height="139" alt="image" src="https://github.com/user-attachments/assets/e3b20e4d-2183-4b54-bc2b-a48f15ef30da" />
 
-<img width="729" height="101" alt="image" src="https://github.com/user-attachments/assets/611f3aae-6329-4580-9840-8a2a676760e4" />
 <img width="722" height="410" alt="image" src="https://github.com/user-attachments/assets/c4c68595-4e28-4c86-bbe0-769b9c6b1bbf" />
 
 
